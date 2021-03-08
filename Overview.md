@@ -1,5 +1,5 @@
 # Properties
-All callback can have a `properties` parameter, this object can multiple members and are specific either when executing a function, or filled automatically when an event is triggered.
+All callback can have a `properties` parameter, this object can contain multiple members and are specified either when executing a function, or filled automatically when an event is triggered.
 
 For example if you have a `Player` field inside the properties object, you should be able to do: (see the types.md document)
 ```js
