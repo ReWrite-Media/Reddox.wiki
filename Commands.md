@@ -9,6 +9,13 @@ let data = executor.run("help")
 // Use 'data'...
 ```
 
+Sometimes, you might prefer to run a command as if the sender was a specific player:
+```js
+// You cannot create a player object from nothing, it can be retrieved from an event or command.
+let data = executor.runAs(player, "help")
+// Use 'data'...
+```
+
 Each command has its own data members hence this page.
 
 # Commands
