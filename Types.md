@@ -26,6 +26,8 @@ Represents an item in-game
 * material
 * amount
 
+The `toString` method is identical to how items are represented in commands, like `minecraft:stone_shovel{"Count":1B,"id":"minecraft:stone_shovel"}`
+
 ## Entity
 Represents an entity in-game
 * uuid
