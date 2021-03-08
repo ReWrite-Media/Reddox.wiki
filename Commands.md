@@ -5,7 +5,7 @@ For example when running `/health add Notch 10` you might want to know if the co
 
 You can execute commands like so:
 ```js
-let data = executor.run("/help")
+let data = executor.run("help")
 // Use 'data'...
 ```
 
