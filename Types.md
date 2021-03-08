@@ -34,5 +34,7 @@ Represents an entity in-game
 * type
 * position
 
+`toString` will return the entity UUID.
+
 ## Player (extends Entity)
 * username
