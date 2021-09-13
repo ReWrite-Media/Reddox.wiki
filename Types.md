@@ -1,7 +1,7 @@
 # Overview
 Types are here to retrieve high-level elements from the server (eg entity, position) without always having to use commands. For example checking if the Y of a player is higher than 50 is as easy as getting the number and checking it based on your language of choice.
 
-Just in case, every type is defined [here](https://github.com/ReWrite-Media/MineScript/tree/master/src/main/java/net/minestom/script/object)
+Just in case, every type are defined [here](https://github.com/ReWrite-Media/Reddox/tree/master/src/main/java/net/minestom/script/property)
 
 # Types
 
